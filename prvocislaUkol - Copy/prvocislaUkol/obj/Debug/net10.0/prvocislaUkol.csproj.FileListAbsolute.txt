@@ -1,0 +1,15 @@
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.AssemblyInfoInputs.cache
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.AssemblyInfo.cs
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.csproj.CoreCompileInputs.cache
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\bin\Debug\net10.0\prvocislaUkol.exe
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\bin\Debug\net10.0\prvocislaUkol.deps.json
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\bin\Debug\net10.0\prvocislaUkol.runtimeconfig.json
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\bin\Debug\net10.0\prvocislaUkol.dll
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\bin\Debug\net10.0\prvocislaUkol.pdb
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.dll
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\refint\prvocislaUkol.dll
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.pdb
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocislaUkol.genruntimeconfig.cache
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\ref\prvocislaUkol.dll
+C:\Users\minhd\source\repos\prvocislaUkol\prvocislaUkol\obj\Debug\net10.0\prvocisl.3699AA9F.Up2Date
