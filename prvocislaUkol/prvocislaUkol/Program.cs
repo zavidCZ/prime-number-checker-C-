@@ -1,0 +1,49 @@
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace prvocislaUkol
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Zadej cislo: ");
+
+            int Cislo = Int32.Parse(Console.ReadLine());
+            int DeliciCislo = Cislo - 2;
+            int PocetDelitelu = 2;
+
+            Console.WriteLine(Cislo);
+            Console.WriteLine(DeliciCislo);
+
+            if (Cislo == 0)
+            { Console.WriteLine("0 nelze delit 0"); }
+            else if (Cislo == 1)
+            { Console.WriteLine("1 ma pouze jednoho delitele"); }
+            else
+            {
+                while (PocetDelitelu == 2 && DeliciCislo > 1)
+                {
+                    if (Cislo % DeliciCislo == 0)
+                    { 
+                        PocetDelitelu++; 
+                        Console.WriteLine($" delim {Cislo} s {DeliciCislo}");
+                    }
+                    else
+                    { 
+                        DeliciCislo-=2;
+                        Console.WriteLine($" delim {Cislo} s {DeliciCislo}");
+                    }
+                    
+                }
+                if (PocetDelitelu > 2)
+                { Console.WriteLine("cislo neni prvocislo"); }
+                else
+                { Console.WriteLine("cislo je prvocislo"); }
+            }
+        }
+    }
+}
+
+
+
+
