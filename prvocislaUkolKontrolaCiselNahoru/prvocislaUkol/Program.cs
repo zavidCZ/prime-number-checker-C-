@@ -1,4 +1,4 @@
-﻿using System.Security.Cryptography.X509Certificates;
+using System.Security.Cryptography.X509Certificates;
 
 namespace prvocislaUkol
 {
@@ -14,7 +14,7 @@ namespace prvocislaUkol
             int PocetDelitelu = 2;
             bool Bezi = true;
             Console.WriteLine(Cislo);
-            Console.WriteLine(DeliciCislo);
+            //Console.WriteLine(DeliciCislo);
 
             void KontrolaPrvocisel()
             {
@@ -23,22 +23,22 @@ namespace prvocislaUkol
                     if (Cislo % DeliciCislo == 0)
                     {
                         PocetDelitelu++;
-                        Console.WriteLine($"delim {Cislo} s {DeliciCislo} (26)");
+                        //Console.WriteLine($"delim {Cislo} s {DeliciCislo} (26)");
                         Bezi = false;
-                        Console.WriteLine(Bezi);
+                        //Console.WriteLine(Bezi);
                     }
                     else
                     {
                         DeliciCislo -= 2;
-                        Console.WriteLine($"delim {Cislo} s {DeliciCislo}(33)");
-                        Console.WriteLine(Bezi);
+                        //Console.WriteLine($"delim {Cislo} s {DeliciCislo}(33)");
+                        //Console.WriteLine(Bezi);
 
                     }
 
                 }
                 if (PocetDelitelu > 2)
                 {
-                    Console.WriteLine($"{Cislo} neni prvocislo (41)");
+                    //Console.WriteLine($"{Cislo} neni prvocislo (41)");
                     Cislo++;
                     PocetDelitelu = 2;
                     DeliciCislo = Cislo - 2;
@@ -52,9 +52,15 @@ namespace prvocislaUkol
             }
 
             if (Cislo == 0)
-            { Console.WriteLine("0 nelze delit 0 (54)"); }
+            { 
+                Console.WriteLine("0 nelze delit 0 (54)");
+                Bezi = false;
+            }
             else if (Cislo == 1)
-            { Console.WriteLine("1 ma pouze jednoho delitele (56)"); }
+            { 
+                Console.WriteLine("1 ma pouze jednoho delitele (56)");
+                Bezi = false;
+            }
             else
             {
                 KontrolaPrvocisel();
@@ -62,18 +68,22 @@ namespace prvocislaUkol
             }
             if (PocetDelitelu > 2)
             {
-                Console.WriteLine($"{Cislo} neni prvocislo (64)");
+                //Console.WriteLine($"{Cislo} neni prvocislo (64)");
                 Cislo++;
-                Console.WriteLine(Cislo);
+                //Console.WriteLine(Cislo);
                 while (Bezi == true)
                 {
                     KontrolaPrvocisel();
                 }
             }
+            else if(Bezi == true)
+            {
+                Console.WriteLine($"{Cislo} je prvocislo (75)");
+                KontrolaPrvocisel();
+            }
             else
             {
-                Console.WriteLine($"{Cislo} je prvocislo (74)");
-                KontrolaPrvocisel();
+                
             }
         }
     }
